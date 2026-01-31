@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #8a1111;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 50px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.foto {
+  width: 120px;
+  border-radius: 50%;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .container {
+    margin-top: 20px;
+  }
+
+  .foto {
+    width: 90px;
+  }
+}
